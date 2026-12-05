@@ -66,6 +66,9 @@ label{display:block;font-weight:600;font-size:.9rem}
 input[type=number],input[type=datetime-local],select{width:100%;margin-top:4px;padding:9px 10px;border:1.5px solid var(--line);border-radius:6px;background:var(--card);min-width:0}
 input[type=range]{width:100%;accent-color:var(--blue)}
 .fields{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:12px}
+.fields>label:has(>select){grid-column:1/-1}
+select{text-overflow:ellipsis}
+@media (max-width:380px){select{font-size:.92rem;padding-inline:8px 6px}}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .note{background:var(--warn-soft);border-radius:6px;padding:11px 14px;margin-top:12px}
 .good{background:var(--green-soft)}
