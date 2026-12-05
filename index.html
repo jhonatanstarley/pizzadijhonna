@@ -56,8 +56,9 @@ main{padding-block:22px 40px}
 .tag{display:inline-block;border-radius:4px;padding:2px 9px;font-size:.82rem;font-weight:700;background:var(--blue-soft)}
 .tag.ok{background:var(--green-soft);color:var(--green)} .tag.mid{background:var(--warn-soft)} .tag.no{color:var(--red);border:1px solid var(--red);background:transparent}
 table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-td,th{padding:7px 4px;border-bottom:1px dashed var(--line);text-align:left;vertical-align:top}
+td,th{padding:7px 4px;border-bottom:1px dashed var(--line);text-align:left;vertical-align:top;overflow-wrap:anywhere}
 td:last-child,th:last-child{text-align:right}
+#pres .recipe>table{width:calc(100% - 36px)}
 .scroll{overflow-x:auto}
 details summary{cursor:pointer;font-weight:700;padding:4px 0}
 ol,ul{padding-left:20px;margin:8px 0}li{margin:5px 0}
